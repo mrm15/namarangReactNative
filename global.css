@@ -1,2 +1,29 @@
 @import "tailwindcss";
 @import "uniwind";
+
+@theme {
+  /* Fonts */
+  --font-byekan: "BYekan+";
+
+}
+
+@layer theme {
+  :root {
+    @variant light {
+      --color-background: #ffffff;
+      --color-foreground: #09090b;
+      --color-card: #f4f4f5;
+      --color-primary: #2563eb;
+      --color-seccess: #228B22;
+
+    }
+
+    @variant dark {
+      --color-background: #09090b;
+      --color-foreground: #ffffff;
+      --color-card: #18181b;
+      --color-primary: #3b82f6;
+      --color-seccess: #228B22;
+    }
+  }
+}

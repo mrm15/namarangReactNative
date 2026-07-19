@@ -1,6 +1,6 @@
+import LoginScreen from '@/features/auth/screens/LoginScreen';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { AppStackParamList } from './types';
-import HomeScreen from '@/features/home/screens/HomeScreen';
 
 const Stack = createNativeStackNavigator<AppStackParamList>();
 
@@ -12,7 +12,7 @@ export default function AppStack() {
         animation: 'slide_from_right',
       }}
     >
-      <Stack.Screen name="Home" component={HomeScreen} />
+      <Stack.Screen name="Home" component={LoginScreen} />
     </Stack.Navigator>
   );
 }

@@ -1,9 +1,19 @@
-import { View, Text } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
+import { Uniwind } from 'uniwind';
 
 export default function HomeScreen() {
   return (
-    <View className="flex-1 items-center justify-center bg-zinc-950">
-      <Text className="text-3xl font-bold text-white">HomeScreen 🚚</Text>
+    <View className={'bg-background flex-1'}>
+      <Text className="text-foreground">HomeScreen 🚚</Text>
+
+      <Pressable
+        onPress={() =>
+          Uniwind.setTheme(Uniwind.currentTheme === 'dark' ? 'light' : 'dark')
+        }
+        className="mt-8 rounded-xl bg-blue-600 px-6 py-3"
+      >
+        <Text className="font-bold text-white">تغییر تم</Text>
+      </Pressable>
     </View>
   );
 }
